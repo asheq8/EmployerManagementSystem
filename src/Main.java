@@ -5,7 +5,7 @@ import java.util.Scanner;public class Main {
         employees[1] = new Employee("Daniel", "Brown", 420000.0);
         employees[2] = new Employee();
 
-        employees[0].setFirstName("Emma");
+        employees[0].setFirstName("Ethan");
         employees[0].setLastName("Wilson");
         employees[0].setSalary(350000.0);
 
